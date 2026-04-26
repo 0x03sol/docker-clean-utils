@@ -1,3 +1,4 @@
 #!/bin/bash
-echo 'Cleaning docker...'
+echo 'Cleaning docker images...'
+docker image prune -a -f
 
