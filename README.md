@@ -1,4 +1,10 @@
 # Docker Clean Utils
 
-A simple set of utilities to clean up dangling Docker resources to free up disk space on servers.
+A simple script to clean up unused Docker resources.
 
+## Usage
+
+Make the script executable:
+chmod +x clean.sh`n
+Run it:
+./clean.sh`n
